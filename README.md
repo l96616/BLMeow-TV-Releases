@@ -14,7 +14,7 @@
 
 </div>
 
-> 第三方哔哩哔哩 TV 客户端，仅用于个人学习与交流，无破解及收费内容，所有数据均来自 B 站官方接口，开发者不对内容负责。应用仅进行匿名应用活跃统计，不收集 B 站 UID、Cookie 或观看记录等一切个人隐私信息。
+> 第三方哔哩哔哩 TV 客户端，仅用于个人学习与交流，vibe coding。 无破解及收费内容，所有数据均来自 B 站官方接口，开发者不对内容负责。应用仅进行匿名应用活跃统计，不收集 B 站 UID、Cookie 或观看记录等一切个人隐私信息。
 >
 > *A third-party Bilibili client for Android TV, for personal learning and communication only. No cracking or paid features — all data comes directly from official Bilibili APIs. Only anonymous active-use statistics are collected; no Bilibili UID, cookies, or watch history are ever gathered.*
 
