@@ -18,6 +18,10 @@
 >
 > *A third-party Bilibili client for Android TV, for personal learning and communication only. No cracking or paid features — all data comes directly from official Bilibili APIs. Only anonymous active-use statistics are collected; no Bilibili UID, cookies, or watch history are ever gathered.*
 
+## 致谢 Acknowledgements
+
+部分排版参考（非常优秀的tv版本）：https://github.com/xiaye13579/BBLL
+
 ## 常见问题 Q&A
 
 #### 软件收费吗？
